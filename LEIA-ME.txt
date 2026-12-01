@@ -1,19 +1,16 @@
-RK PRATAS — GESTÃO (versão inicial)
+RK PRATAS — PACOTE ATUALIZADO
 
-Conteúdo:
-- index.html: aplicativo web
-- manifest.webmanifest: configuração de instalação
-- sw.js: cache para funcionamento offline após primeiro acesso
-- icon.svg: ícone
+Inclui cadastro de produtos, vendas com vários itens, despesas, backup/restauração e bloqueio local por senha.
 
-IMPORTANTE:
-Esta versão guarda os dados no armazenamento local do navegador (localStorage).
-Os dados não sincronizam entre aparelhos e podem ser apagados se os dados do navegador forem limpos.
-Use a opção Dados > Baixar backup regularmente.
+REGRAS DE VENDA A PRAZO
+- Acréscimo de R$ 5 por unidade de cada peça que não seja anel.
+- Anéis não recebem acréscimo.
+- À vista e Pix não recebem acréscimo.
+- De 1 a 2 unidades: 2 parcelas; a partir de 3 unidades: 3 parcelas.
+- A primeira parcela é registrada como entrada na data da venda; as demais vencem mensalmente.
 
-Para virar um app instalável com ícone na tela inicial:
-1. Publique estes arquivos em um serviço gratuito de hospedagem estática com HTTPS, por exemplo GitHub Pages.
-2. Abra o endereço publicado no Chrome do Android.
-3. Menu ⋮ > Adicionar à tela inicial / Instalar app.
+IMPORTANTE SOBRE A SENHA
+Na primeira abertura após a atualização, você cria a senha no próprio celular. É um bloqueio local simples; não protege o código do site nem substitui autenticação profissional.
 
-Não há mensalidade de software ou hospedagem no GitHub Pages para uso dentro das cotas e regras gratuitas. A publicação exige criar/configurar uma conta GitHub.
+DADOS
+O sistema mantém a chave local de dados rkpratas_v1. Antes de atualizar, exporte o backup na aba Dados. Não limpe os dados do Chrome nem desinstale o app.
